@@ -132,7 +132,11 @@ class MonthDayFragment : Fragment(), MonthlyCalendar, RefreshRecyclerViewListene
 
         val listItems = requireActivity().getEventListItems(filtered, mSelectedDayCode.isEmpty(), false)
         if (mSelectedDayCode.isNotEmpty()) {
+<<<<<<< HEAD
             binding.monthDaySelectedDayLabel.text = Formatter.getDateFromCode(requireActivity(), mSelectedDayCode, false)
+=======
+            mHolder.month_day_selected_day_label.text = Formatter.getDateFromCode(mSelectedDayCode, false)
+>>>>>>> 535f0ae (Localized date format)
         }
 
         activity?.runOnUiThread {
